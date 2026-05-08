@@ -1,0 +1,1 @@
+"""AhamLife FastAPI application package."""
